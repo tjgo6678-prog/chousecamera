@@ -7,9 +7,7 @@
 <meta name="claude:search" content="씨하우스 프로덕션 카메라팀의 회사 홈페이지 시안. 뷰파인더 모양의 첫 화면, 프로그램 포스터 격자, 회사 소개, 촬영 문의 영역을 볼 수 있다.">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--fg:#17202b;--sub:#5b6673;--soft:#eef1f4;--red:#d9252f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161f;--fg:#eef1f4;--sub:#a3afbc;--soft:#1a2330;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#10161f;--fg:#eef1f4;--sub:#a3afbc;--soft:#1a2330;color-scheme:dark}
+:root{--bg:#0f1013;--fg:#f4f4f2;--sub:#a4a7ad;--soft:#1d1e22;--red:#e73338;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:inherit;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
 body{background:var(--bg);color:var(--fg);font:400 16px/1.7 'Noto Sans KR',sans-serif;word-break:keep-all}
@@ -38,35 +36,32 @@ h3{font-size:18px;margin-bottom:6px}
 .about p{color:var(--sub)}
 footer{background:#17202b;color:#cbd4de;padding:56px 5vw}
 footer h2{color:#fff}
+.en{display:block;font-size:max(13px,.5em);font-weight:400;line-height:1.5;opacity:.75}
+nav .en{font-size:12px}
+img{max-width:100%;display:block}
+.logo img{height:36px}
+.hero,footer{background:var(--bg);color:var(--fg)}
+.mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:24px}
+.mosaic img{width:100%;aspect-ratio:3/2;object-fit:cover}
+figure{max-width:1100px;margin:0 auto 56px}
+figcaption{margin-bottom:12px;border-left:4px solid var(--red);padding-left:14px}
+figcaption p{color:var(--sub)}
+figure img{width:100%}
+ul{columns:2 300px;column-gap:40px;padding:16px 0 0 18px;color:var(--sub);max-width:1100px}
+summary{cursor:pointer;font-weight:500}
+@media(max-width:600px){.mosaic{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
 <header>
-<a class="logo" href="#top">C-HOUSE</a>
-<nav><a href="#programs">프로그램</a><a href="#about">회사 소개</a><a href="#contact">촬영 문의</a></nav>
+<a class="logo" href="#top"><img src="img/logo.png" alt="C-HOUSE Camera Production"></a>
+<nav><a href="#programs">프로그램<span class="en" lang="en">Programs</span></a><a href="#about">회사 소개<span class="en" lang="en">About</span></a><a href="#contact">촬영 문의<span class="en" lang="en">Contact</span></a></nav>
 </header>
 <main id="top">
-<div class="hero"><div class="frame">
-<div class="rec"><i></i>REC</div>
-<h1>현장의 순간을<br>놓치지 않는 카메라</h1>
-<p>씨하우스 프로덕션은 여의도에서 활동하는 촬영 전문 카메라팀입니다.</p>
-</div></div>
-<section id="programs">
-<h2>프로그램</h2>
-<div class="grid">
-<div class="poster">대표 작품 1</div><div class="poster">대표 작품 2</div><div class="poster">대표 작품 3</div><div class="poster">대표 작품 4</div><div class="poster">대표 작품 5</div><div class="poster">대표 작품 6</div><div class="poster">대표 작품 7</div><div class="poster">대표 작품 8</div>
-</div>
-</section>
-<section class="about" id="about">
-<div><h2>회사 소개</h2><p>기획 의도에 맞는 화면을 현장에서 함께 만듭니다.</p></div>
-<div><h3>촬영 분야</h3><p>분야 입력 예정 (예능, 다큐멘터리, 광고, 행사 등)</p></div>
-<div><h3>보유 장비</h3><p>카메라·렌즈 목록 입력 예정</p></div>
-<div><h3>연혁</h3><p>설립 연도와 주요 이력 입력 예정</p></div>
-</section>
-</main>
+<div class="hero"><h1>방송·광고·OTT·전시영상<br>촬영전문<span class="en" lang="en">Camera production for broadcast, commercials, OTT and exhibition films</span></h1><p>SINCE 2002, 씨하우스 카메라 프로덕션<span class="en" lang="en">C-HOUSE Camera Production, Yeouido, Seoul</span></p><div class="mosaic"><img src="img/main1.jpg" alt="대표 작업 사진 1"><img src="img/main2.jpg" alt="대표 작업 사진 2"><img src="img/main3.jpg" alt="대표 작업 사진 3"><img src="img/main4.jpg" alt="대표 작업 사진 4"><img src="img/main5.jpg" alt="대표 작업 사진 5"><img src="img/main6.jpg" alt="대표 작업 사진 6"></div></div><section id="programs"><h2>작품<span class="en" lang="en">Works</span></h2><figure><figcaption><h3>TV 프로그램</h3><p>드라마·다큐·리얼리티·뷰티 / TV programs</p></figcaption><a href="img/tv.jpg" target="_blank"><img loading="lazy" src="img/tv.jpg" alt="TV 프로그램 작업 사진"></a></figure><figure><figcaption><h3>On Air</h3><p>TV 촬영·특수촬영 / Broadcast and special shooting</p></figcaption><a href="img/onair.jpg" target="_blank"><img loading="lazy" src="img/onair.jpg" alt="On Air 작업 사진"></a></figure><figure><figcaption><h3>다큐멘터리</h3><p>고속·항공·타임랩스 / Documentary</p></figcaption><a href="img/docu.jpg" target="_blank"><img loading="lazy" src="img/docu.jpg" alt="다큐멘터리 작업 사진"></a></figure><figure><figcaption><h3>광고·브랜드 필름</h3><p>TVCF·바이럴 / Commercials</p></figcaption><a href="img/tvcf.jpg" target="_blank"><img loading="lazy" src="img/tvcf.jpg" alt="광고·브랜드 필름 작업 사진"></a></figure><figure><figcaption><h3>기업 영상</h3><p>한국타이어 / Corporate film, Hankook</p></figcaption><a href="img/brand.jpg" target="_blank"><img loading="lazy" src="img/brand.jpg" alt="기업 영상 작업 사진"></a></figure><figure><figcaption><h3>바이럴 필름</h3><p>항공·타임랩스·슈팅카·수중 / Viral film</p></figcaption><a href="img/viral.jpg" target="_blank"><img loading="lazy" src="img/viral.jpg" alt="바이럴 필름 작업 사진"></a></figure><figure><figcaption><h3>온라인·갤러리</h3><p>교육·MV·공공기관 / Online, music video, government</p></figcaption><a href="img/online.jpg" target="_blank"><img loading="lazy" src="img/online.jpg" alt="온라인·갤러리 작업 사진"></a></figure><figure><figcaption><h3>특수촬영 현장</h3><p>수중·크로마·항공·360VR / Special shooting</p></figcaption><a href="img/special.jpg" target="_blank"><img loading="lazy" src="img/special.jpg" alt="특수촬영 현장 작업 사진"></a></figure></section><section class="about" id="about"><div><h2>회사 소개<span class="en" lang="en">About</span></h2><p>2002년 (주)씨하우스로 설립해 2018년 씨하우스프로덕션으로 상호를 바꿨습니다. TV 촬영에서 출발해 광고, 박물관·전시관 영상까지 영역을 넓혀 왔습니다.<span class="en" lang="en">Founded in 2002 as C-HOUSE Co., Ltd. and renamed C-HOUSE Production in 2018. We began in television and have expanded to commercials and museum and exhibition films.</span></p></div><div><h3>Broadcast</h3><p>드라마·다큐·리얼리티·뷰티·예능<span class="en" lang="en">Drama, documentary, reality, beauty, entertainment</span></p></div><div><h3>Commercial</h3><p>TVCF·바이럴·MV·홍보·전시영상<span class="en" lang="en">TV commercials, viral, music videos, promotional and exhibition films</span></p></div><div><h3>Special</h3><p>수중·항공·고속·360VR·크로마·타임랩스·하이퍼랩스·슈팅카·RC카<span class="en" lang="en">Underwater, aerial, high-speed, 360 VR, chroma key, time-lapse, hyperlapse, shooting car, RC car</span></p></div><div><h3>ENG / Cine crew</h3><p>카메라·조명·동시녹음·거치·그립·스테디캠<span class="en" lang="en">Camera, lighting, sync sound, rigging, grip, Steadicam</span></p></div></section><section><h2>함께한 곳<span class="en" lang="en">Clients</span></h2><figure><img loading="lazy" src="img/clients.jpg" alt="함께한 방송사·플랫폼·기업·기관 로고"></figure><details><summary>주요 실적 전체 보기 (Track record, Korean)</summary><ul><li>대우증권 홍보영상</li><li>머드펙 광고</li><li>자화전자 홍보영화</li><li>Sky Life (Wave TV)</li><li>영상다큐 “아름다운 여행”(50분) 24편 제작</li><li>CJ미디어 O&Live 채널 “Element of style” 패션매거진(30분) 13편 제작</li><li>제시카 발란스요가& 제작</li><li>이사비 Diet yoga& 제작</li><li>방송위원회 지원 다큐멘터리 2편 제작</li><li>삼성물산 상·하반기 신입사원 기록영상물 제작</li><li>여수해양 EXPO “앙골라관” 기록영상물 제작</li><li>영산 조용기자선재단 몽골·베트남 캠페인 영상물 제작</li><li>대한민국 녹색체험전 기록영상물 제작 (산업통상자원부 주관)</li><li>에너지경제신문 홍보영상물 제작</li><li>금당광산 홍보영상 제작</li><li>세계안전박람회 기상청부분 기록영상물 제작</li><li>서울중부발전본부 홍보영상 / 전시관영상 제작</li><li>한국문화재청·재단 창덕궁영상 총괄 제작</li><li>국립해양박물관 태안 전시용 영상</li><li>KDI SCHOOL 졸업식 및 행사영상</li><li>MBC every1 대한외국인</li><li>MBC every1 시골경찰 리턴즈</li><li>MBN 강석우의 종점여행</li><li>VIGLOO 세로형 웹드라마 ‘어쩌다 하우스 메이트’ 촬영</li><li>NETFLIX ‘흑백요리사’ 촬영팀 지원</li><li>동아대학교 홍보영화</li><li>학술진흥회 홍보영화</li><li>EBS 특집 다큐페스티발 “캄보디아...폴폿 25년 그 후”</li><li>MBC 방송의날 특집 “디지털시대가 온다” HD 촬영</li><li>KBS 추석특집 ENG 멀티 녹화</li><li>SKY LIFE (WAVETV) “HD 코리아” 충북·경남·강원 촬영 (3편)</li><li>MBC 특집다큐 “세계의 금융-크레딧뱅크” 프랑스·이탈리아</li><li>케이블TV O&LIVE, M-NET미디어 ENG 카메라 연간계약 운용</li><li>지상파DMB U1 MEDIA 스튜디오 카메라 연간계약 운용</li><li>CJ오쇼핑 외주 협력업체 ENG 카메라 촬영 단일계약 운용</li><li>CJ tvN 외주 협력업체 ENG 카메라 촬영 연간계약 운용</li><li>MBC플러스미디어 스튜디오 카메라 외주 협력업체 연간계약운용</li><li>한강 플로팅아일랜드 “한강 둥둥섬” 기록영상물</li><li>tvN SNL KOREA TITLE</li><li>여수해양 EXPO 몽골관 3개월 기록촬영</li><li>미국 올랜도 삼성전자 IT EXPO 촬영</li><li>삼성 사내방송 SBC ENG촬영 협력업체 등록</li><li>UHD 개국특집 “트레버 버킷리스트” 브라질 4편</li><li>UHD “THE TRAIN”</li><li>UHD “버블로 보는 세상”</li><li>UHD ASIA tvN “MUST” 아시아 50분 5편</li><li>UHD SKY LIFE “혼자하는 여행” 이탈리아·프랑스</li><li>UHD 설특집 한국의 색 “COLOR SIGN” 60분 3편</li><li>UHD 몽골랠리 60분 3편</li><li>네이버·아프리카TV 중계권 및 뷰티프로그램 제작/촬영</li><li>TV조선 다큐·교양 프로그램 촬영팀</li><li>홈쇼핑 VCR 제작물 / 국제영화제 중계권 등</li></ul></details></section></main>
 <footer id="contact">
-<h2>촬영 문의</h2>
-<p>전화: 입력 예정<br>이메일: 입력 예정<br>주소: 서울 여의도 (상세 주소 입력 예정)</p>
+<h2>촬영 문의<span class="en" lang="en">Contact</span></h2>
+<p>전화 (Tel): <a href="tel:+8227823822">02-782-3822</a><br>카카오톡 (KakaoTalk): 씨하우스프로덕션<br>이메일 (Email): <a href="mailto:c-house616@naver.com">c-house616@naver.com</a><br>주소: 서울 영등포구 국회대로70길 7, 동아빌딩<span class="en" lang="en">Address: Dong-A Building, 7, Gukhoe-daero 70-gil, Yeongdeungpo-gu, Seoul, Republic of Korea</span></p>
 </footer>
 </body>
 </html>
