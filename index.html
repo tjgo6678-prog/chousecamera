@@ -1,67 +1,71 @@
-<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>씨하우스 프로덕션</title>
-<meta name="claude:search" content="씨하우스 프로덕션 카메라팀의 회사 홈페이지 시안. 뷰파인더 모양의 첫 화면, 프로그램 포스터 격자, 회사 소개, 촬영 문의 영역을 볼 수 있다.">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;900&display=swap" rel="stylesheet">
+<meta name="claude:search" content="씨하우스 프로덕션 카메라 프로덕션의 회사 홈페이지. 장면이 바뀌는 첫 화면, 분야별 작품 갤러리, 촬영 분야, 거래처, 문의 정보를 볼 수 있다.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;500;900&family=Archivo:wght@800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0f1013;--fg:#f4f4f2;--sub:#a4a7ad;--soft:#1d1e22;--red:#e73338;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:inherit;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
-body{background:var(--bg);color:var(--fg);font:400 16px/1.7 'Noto Sans KR',sans-serif;word-break:keep-all}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding:14px 5vw}
-.logo{font-weight:900;font-size:20px}
-nav{display:flex;gap:20px}
-a{color:inherit;text-decoration:none}
-a:hover{color:var(--red)}
-.hero{background:#17202b;color:#fff;padding:24px 5vw}
-.frame{min-height:62vh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px 4vw;background:
-linear-gradient(#fff,#fff) 0 0/48px 2px,linear-gradient(#fff,#fff) 0 0/2px 48px,
-linear-gradient(#fff,#fff) 100% 0/48px 2px,linear-gradient(#fff,#fff) 100% 0/2px 48px,
-linear-gradient(#fff,#fff) 0 100%/48px 2px,linear-gradient(#fff,#fff) 0 100%/2px 48px,
-linear-gradient(#fff,#fff) 100% 100%/48px 2px,linear-gradient(#fff,#fff) 100% 100%/2px 48px;background-repeat:no-repeat}
-.rec{display:flex;align-items:center;gap:10px;margin-bottom:auto;font-weight:500}
-.rec i{width:12px;height:12px;border-radius:50%;background:#ff3b46}
-h1{font-weight:900;font-size:clamp(34px,6.5vw,76px);line-height:1.2;margin:32px 0 12px}
-.hero p{color:#cbd4de;max-width:34em}
-section{padding:72px 5vw}
-h2{font-weight:900;font-size:30px;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.poster{aspect-ratio:2/3;background:var(--soft);display:flex;align-items:flex-end;padding:14px;font-weight:500;color:var(--sub)}
-.about{background:var(--soft);display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
-h3{font-size:18px;margin-bottom:6px}
-.about p{color:var(--sub)}
-footer{background:#17202b;color:#cbd4de;padding:56px 5vw}
-footer h2{color:#fff}
-.en{display:block;font-size:max(13px,.5em);font-weight:400;line-height:1.5;opacity:.75}
-nav .en{font-size:12px}
-img{max-width:100%;display:block}
-.logo img{height:36px}
-.hero,footer{background:var(--bg);color:var(--fg)}
-.mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:24px}
-.mosaic img{width:100%;aspect-ratio:3/2;object-fit:cover}
-figure{max-width:1100px;margin:0 auto 56px}
-figcaption{margin-bottom:12px;border-left:4px solid var(--red);padding-left:14px}
-figcaption p{color:var(--sub)}
-figure img{width:100%}
-ul{columns:2 300px;column-gap:40px;padding:16px 0 0 18px;color:var(--sub);max-width:1100px}
-summary{cursor:pointer;font-weight:500}
-@media(max-width:600px){.mosaic{grid-template-columns:repeat(2,1fr)}}
-</style>
-</head>
-<body>
-<header>
-<a class="logo" href="#top"><img src="img/logo.png" alt="C-HOUSE Camera Production"></a>
-<nav><a href="#programs">프로그램<span class="en" lang="en">Programs</span></a><a href="#about">회사 소개<span class="en" lang="en">About</span></a><a href="#contact">촬영 문의<span class="en" lang="en">Contact</span></a></nav>
-</header>
+:root{--bg:#0b0c0f;--fg:#f3f2ee;--sub:#9a9da5;--line:#26282e;--red:#e73338;color-scheme:dark;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:300 16px/1.7 'Noto Sans KR',sans-serif;word-break:keep-all}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.en{display:block;font-size:13px;color:var(--sub);line-height:1.5}
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;transition:background .4s}
+header.on{background:#0b0c0ff2}header img{height:32px}nav{display:flex;gap:22px;font-size:14px}nav a:hover{color:var(--red)}
+.hero{position:relative;height:640px;height:max(560px,92svh);overflow:hidden;display:flex;align-items:flex-end;padding:0 5vw 72px}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:show 30s linear infinite}
+@keyframes show{0%{opacity:0;transform:scale(1.18) translateX(2%);filter:blur(8px)}5%{opacity:1;filter:blur(0)}20%{opacity:1}26%{opacity:0}27%,100%{opacity:0;transform:scale(1) translateX(-1%)}}
+@keyframes show2{0%{opacity:0;transform:scale(1) translateX(-2%);filter:blur(8px)}5%{opacity:1;filter:blur(0)}20%{opacity:1}26%{opacity:0}27%,100%{opacity:0;transform:scale(1.18) translateX(1%)}}
+.hero>img:nth-child(even){animation-name:show2!important}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0c0f66,#0b0c0f22 40%,#0b0c0f)}
+.copy{position:relative;z-index:1;width:100%}
+h1{font-weight:900;font-size:clamp(38px,8vw,96px);line-height:1.15;margin:12px 0}
+h1 b{display:block;overflow:hidden}h1 i{display:block;font-style:normal;animation:up 1s cubic-bezier(.2,.8,.2,1) both}h1 b+b i{animation-delay:.2s}
+@keyframes up{from{transform:translateY(105%)}}
+.tc{font:800 14px Archivo,monospace;font-variant-numeric:tabular-nums}.tc::before{content:"● ";color:var(--red)}
+section{padding:110px 5vw}h2{font:800 clamp(36px,7vw,80px)/1 Archivo,sans-serif;margin-bottom:12px}h2+p{color:var(--sub);margin-bottom:40px}
+.stats{display:flex;flex-wrap:wrap;gap:48px;border-top:1px solid var(--line);padding-top:32px;margin-top:48px}
+.stats strong{display:block;font:800 56px Archivo;color:var(--red)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--fg);border-radius:99px;padding:6px 18px;font:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.card{position:relative;overflow:hidden;aspect-ratio:16/10;border:0;background:var(--line);color:#fff;cursor:pointer;text-align:left;font:500 16px 'Noto Sans KR',sans-serif}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card span{position:absolute;left:0;right:0;bottom:0;padding:32px 16px 12px;background:linear-gradient(transparent,#000c)}
+.card:hover img,.card:focus-visible img{transform:scale(1.09)}.card[hidden]{display:none}
+.serv{list-style:none}.serv li{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;border-top:1px solid var(--line);padding:32px 0;transition:opacity .8s,transform .8s,padding-left .3s}
+.serv li:hover{padding-left:16px}.serv h3{font:800 32px Archivo}
+.marq{overflow:hidden;background:#fff;margin:0 -5vw}.marq div{display:flex;width:max-content;animation:run 60s linear infinite}.marq img{height:90px;max-width:none}
+@keyframes run{to{transform:translateX(-50%)}}
+details{margin-top:40px}summary{cursor:pointer}ul.rec{columns:2 300px;gap:40px;padding:20px 0 0 18px;color:var(--sub)}
+footer{padding:110px 5vw 60px;border-top:1px solid var(--line)}footer .big{display:block;font:800 clamp(30px,7vw,72px) Archivo;margin:12px 0 32px}footer .big:hover{color:var(--red)}
+.js .rv{opacity:0;transform:translateY(36px)}.rv{transition:opacity .8s,transform .8s}.js .rv.in{opacity:1;transform:none}
+dialog{margin:auto;border:0;background:#000;color:#fff;max-width:94vw}dialog::backdrop{background:#000d}dialog img{width:900px;max-height:75vh;object-fit:contain}dialog p{padding:10px 16px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero>img:first-child{opacity:1}}
+</style></head><body>
+<header><a href="#top"><img src="img/logo.png" alt="C-HOUSE Camera Production"></a><nav><a href="#work">Work</a><a href="#service">Service</a><a href="#client">Client</a><a href="#contact">Contact</a></nav></header>
 <main id="top">
-<div class="hero"><h1>방송·광고·OTT·전시영상<br>촬영전문<span class="en" lang="en">Camera production for broadcast, commercials, OTT and exhibition films</span></h1><p>SINCE 2002, 씨하우스 카메라 프로덕션<span class="en" lang="en">C-HOUSE Camera Production, Yeouido, Seoul</span></p><div class="mosaic"><img src="img/main1.jpg" alt="대표 작업 사진 1"><img src="img/main2.jpg" alt="대표 작업 사진 2"><img src="img/main3.jpg" alt="대표 작업 사진 3"><img src="img/main4.jpg" alt="대표 작업 사진 4"><img src="img/main5.jpg" alt="대표 작업 사진 5"><img src="img/main6.jpg" alt="대표 작업 사진 6"></div></div><section id="programs"><h2>작품<span class="en" lang="en">Works</span></h2><figure><figcaption><h3>TV 프로그램</h3><p>드라마·다큐·리얼리티·뷰티 / TV programs</p></figcaption><a href="img/tv.jpg" target="_blank"><img loading="lazy" src="img/tv.jpg" alt="TV 프로그램 작업 사진"></a></figure><figure><figcaption><h3>On Air</h3><p>TV 촬영·특수촬영 / Broadcast and special shooting</p></figcaption><a href="img/onair.jpg" target="_blank"><img loading="lazy" src="img/onair.jpg" alt="On Air 작업 사진"></a></figure><figure><figcaption><h3>다큐멘터리</h3><p>고속·항공·타임랩스 / Documentary</p></figcaption><a href="img/docu.jpg" target="_blank"><img loading="lazy" src="img/docu.jpg" alt="다큐멘터리 작업 사진"></a></figure><figure><figcaption><h3>광고·브랜드 필름</h3><p>TVCF·바이럴 / Commercials</p></figcaption><a href="img/tvcf.jpg" target="_blank"><img loading="lazy" src="img/tvcf.jpg" alt="광고·브랜드 필름 작업 사진"></a></figure><figure><figcaption><h3>기업 영상</h3><p>한국타이어 / Corporate film, Hankook</p></figcaption><a href="img/brand.jpg" target="_blank"><img loading="lazy" src="img/brand.jpg" alt="기업 영상 작업 사진"></a></figure><figure><figcaption><h3>바이럴 필름</h3><p>항공·타임랩스·슈팅카·수중 / Viral film</p></figcaption><a href="img/viral.jpg" target="_blank"><img loading="lazy" src="img/viral.jpg" alt="바이럴 필름 작업 사진"></a></figure><figure><figcaption><h3>온라인·갤러리</h3><p>교육·MV·공공기관 / Online, music video, government</p></figcaption><a href="img/online.jpg" target="_blank"><img loading="lazy" src="img/online.jpg" alt="온라인·갤러리 작업 사진"></a></figure><figure><figcaption><h3>특수촬영 현장</h3><p>수중·크로마·항공·360VR / Special shooting</p></figcaption><a href="img/special.jpg" target="_blank"><img loading="lazy" src="img/special.jpg" alt="특수촬영 현장 작업 사진"></a></figure></section><section class="about" id="about"><div><h2>회사 소개<span class="en" lang="en">About</span></h2><p>2002년 (주)씨하우스로 설립해 2018년 씨하우스프로덕션으로 상호를 바꿨습니다. TV 촬영에서 출발해 광고, 박물관·전시관 영상까지 영역을 넓혀 왔습니다.<span class="en" lang="en">Founded in 2002 as C-HOUSE Co., Ltd. and renamed C-HOUSE Production in 2018. We began in television and have expanded to commercials and museum and exhibition films.</span></p></div><div><h3>Broadcast</h3><p>드라마·다큐·리얼리티·뷰티·예능<span class="en" lang="en">Drama, documentary, reality, beauty, entertainment</span></p></div><div><h3>Commercial</h3><p>TVCF·바이럴·MV·홍보·전시영상<span class="en" lang="en">TV commercials, viral, music videos, promotional and exhibition films</span></p></div><div><h3>Special</h3><p>수중·항공·고속·360VR·크로마·타임랩스·하이퍼랩스·슈팅카·RC카<span class="en" lang="en">Underwater, aerial, high-speed, 360 VR, chroma key, time-lapse, hyperlapse, shooting car, RC car</span></p></div><div><h3>ENG / Cine crew</h3><p>카메라·조명·동시녹음·거치·그립·스테디캠<span class="en" lang="en">Camera, lighting, sync sound, rigging, grip, Steadicam</span></p></div></section><section><h2>함께한 곳<span class="en" lang="en">Clients</span></h2><figure><img loading="lazy" src="img/clients.jpg" alt="함께한 방송사·플랫폼·기업·기관 로고"></figure><details><summary>주요 실적 전체 보기 (Track record, Korean)</summary><ul><li>대우증권 홍보영상</li><li>머드펙 광고</li><li>자화전자 홍보영화</li><li>Sky Life (Wave TV)</li><li>영상다큐 “아름다운 여행”(50분) 24편 제작</li><li>CJ미디어 O&Live 채널 “Element of style” 패션매거진(30분) 13편 제작</li><li>제시카 발란스요가& 제작</li><li>이사비 Diet yoga& 제작</li><li>방송위원회 지원 다큐멘터리 2편 제작</li><li>삼성물산 상·하반기 신입사원 기록영상물 제작</li><li>여수해양 EXPO “앙골라관” 기록영상물 제작</li><li>영산 조용기자선재단 몽골·베트남 캠페인 영상물 제작</li><li>대한민국 녹색체험전 기록영상물 제작 (산업통상자원부 주관)</li><li>에너지경제신문 홍보영상물 제작</li><li>금당광산 홍보영상 제작</li><li>세계안전박람회 기상청부분 기록영상물 제작</li><li>서울중부발전본부 홍보영상 / 전시관영상 제작</li><li>한국문화재청·재단 창덕궁영상 총괄 제작</li><li>국립해양박물관 태안 전시용 영상</li><li>KDI SCHOOL 졸업식 및 행사영상</li><li>MBC every1 대한외국인</li><li>MBC every1 시골경찰 리턴즈</li><li>MBN 강석우의 종점여행</li><li>VIGLOO 세로형 웹드라마 ‘어쩌다 하우스 메이트’ 촬영</li><li>NETFLIX ‘흑백요리사’ 촬영팀 지원</li><li>동아대학교 홍보영화</li><li>학술진흥회 홍보영화</li><li>EBS 특집 다큐페스티발 “캄보디아...폴폿 25년 그 후”</li><li>MBC 방송의날 특집 “디지털시대가 온다” HD 촬영</li><li>KBS 추석특집 ENG 멀티 녹화</li><li>SKY LIFE (WAVETV) “HD 코리아” 충북·경남·강원 촬영 (3편)</li><li>MBC 특집다큐 “세계의 금융-크레딧뱅크” 프랑스·이탈리아</li><li>케이블TV O&LIVE, M-NET미디어 ENG 카메라 연간계약 운용</li><li>지상파DMB U1 MEDIA 스튜디오 카메라 연간계약 운용</li><li>CJ오쇼핑 외주 협력업체 ENG 카메라 촬영 단일계약 운용</li><li>CJ tvN 외주 협력업체 ENG 카메라 촬영 연간계약 운용</li><li>MBC플러스미디어 스튜디오 카메라 외주 협력업체 연간계약운용</li><li>한강 플로팅아일랜드 “한강 둥둥섬” 기록영상물</li><li>tvN SNL KOREA TITLE</li><li>여수해양 EXPO 몽골관 3개월 기록촬영</li><li>미국 올랜도 삼성전자 IT EXPO 촬영</li><li>삼성 사내방송 SBC ENG촬영 협력업체 등록</li><li>UHD 개국특집 “트레버 버킷리스트” 브라질 4편</li><li>UHD “THE TRAIN”</li><li>UHD “버블로 보는 세상”</li><li>UHD ASIA tvN “MUST” 아시아 50분 5편</li><li>UHD SKY LIFE “혼자하는 여행” 이탈리아·프랑스</li><li>UHD 설특집 한국의 색 “COLOR SIGN” 60분 3편</li><li>UHD 몽골랠리 60분 3편</li><li>네이버·아프리카TV 중계권 및 뷰티프로그램 제작/촬영</li><li>TV조선 다큐·교양 프로그램 촬영팀</li><li>홈쇼핑 VCR 제작물 / 국제영화제 중계권 등</li></ul></details></section></main>
-<footer id="contact">
-<h2>촬영 문의<span class="en" lang="en">Contact</span></h2>
-<p>전화 (Tel): <a href="tel:+8227823822">02-782-3822</a><br>카카오톡 (KakaoTalk): 씨하우스프로덕션<br>이메일 (Email): <a href="mailto:c-house616@naver.com">c-house616@naver.com</a><br>주소: 서울 영등포구 국회대로70길 7, 동아빌딩<span class="en" lang="en">Address: Dong-A Building, 7, Gukhoe-daero 70-gil, Yeongdeungpo-gu, Seoul, Republic of Korea</span></p>
-</footer>
-</body>
-</html>
+<div class="hero"><img src="img/main3.jpg" alt="" style="animation-delay:0s"><img src="img/main1.jpg" alt="" style="animation-delay:6s"><img src="img/main5.jpg" alt="" style="animation-delay:12s"><img src="img/main4.jpg" alt="" style="animation-delay:18s"><img src="img/main2.jpg" alt="" style="animation-delay:24s"><div class="copy"><span class="tc">REC 00:00:00:00</span><h1><b><i>장면이 되는</i></b><b><i>순간을 담다</i></b></h1><p>방송 · 광고 · OTT · 전시영상 촬영전문<span class="en" lang="en">Camera production for broadcast, commercials, OTT and exhibitions</span></p></div></div>
+<section><h2 class="rv">SINCE 2002</h2><p class="rv">여의도의 카메라 프로덕션, 씨하우스입니다. 현장의 흐름을 읽고, 기획 의도를 화면으로 완성합니다.<span class="en" lang="en">A Yeouido-based camera production that turns your concept into the picture.</span></p>
+<div class="stats rv"><div><strong data-n="25">25</strong>년의 현장<span class="en" lang="en">Years on set, 2002–2027</span></div><div><strong data-n="28">28</strong>곳의 파트너<span class="en" lang="en">Broadcasters, platforms and brands</span></div></div></section>
+<section id="work"><h2 class="rv">WORK</h2><p>장면을 누르면 크게 볼 수 있어요.<span class="en" lang="en">Tap a scene to enlarge.</span></p><div class="tabs"><button data-f="all" aria-pressed="true">All</button><button data-f="tv" aria-pressed="false">방송 TV</button><button data-f="docu" aria-pressed="false">다큐 Docu</button><button data-f="ad" aria-pressed="false">광고 Ads</button><button data-f="film" aria-pressed="false">영상 Films</button><button data-f="set" aria-pressed="false">현장 On set</button></div><div class="grid"><button class="card rv" data-c="tv"><img loading="lazy" src="img/w00.jpg" alt="대한외국인"><span>대한외국인</span></button><button class="card rv" data-c="tv"><img loading="lazy" src="img/w01.jpg" alt="내일은 태권왕"><span>내일은 태권왕</span></button><button class="card rv" data-c="tv"><img loading="lazy" src="img/w02.jpg" alt="시골경찰 리턴즈"><span>시골경찰 리턴즈</span></button><button class="card rv" data-c="tv"><img loading="lazy" src="img/w03.jpg" alt="내일은 태권왕"><span>내일은 태권왕</span></button><button class="card rv" data-c="tv"><img loading="lazy" src="img/w04.jpg" alt="SEOUL 100X"><span>SEOUL 100X</span></button><button class="card rv" data-c="docu"><img loading="lazy" src="img/w05.jpg" alt="몽골랠리"><span>몽골랠리</span></button><button class="card rv" data-c="docu"><img loading="lazy" src="img/w06.jpg" alt="몽골랠리"><span>몽골랠리</span></button><button class="card rv" data-c="docu"><img loading="lazy" src="img/w07.jpg" alt="COLOR SIGN"><span>COLOR SIGN</span></button><button class="card rv" data-c="docu"><img loading="lazy" src="img/w08.jpg" alt="해외 다큐"><span>해외 다큐</span></button><button class="card rv" data-c="ad"><img loading="lazy" src="img/w09.jpg" alt="브랜드 필름"><span>브랜드 필름</span></button><button class="card rv" data-c="ad"><img loading="lazy" src="img/w10.jpg" alt="광고"><span>광고</span></button><button class="card rv" data-c="ad"><img loading="lazy" src="img/w11.jpg" alt="종가집"><span>종가집</span></button><button class="card rv" data-c="ad"><img loading="lazy" src="img/w12.jpg" alt="바이럴 필름"><span>바이럴 필름</span></button><button class="card rv" data-c="ad"><img loading="lazy" src="img/w13.jpg" alt="바이럴 필름"><span>바이럴 필름</span></button><button class="card rv" data-c="film"><img loading="lazy" src="img/w14.jpg" alt="창덕궁 달빛기행"><span>창덕궁 달빛기행</span></button><button class="card rv" data-c="film"><img loading="lazy" src="img/w15.jpg" alt="전시·홍보 영상"><span>전시·홍보 영상</span></button><button class="card rv" data-c="film"><img loading="lazy" src="img/w16.jpg" alt="산업 영상"><span>산업 영상</span></button><button class="card rv" data-c="film"><img loading="lazy" src="img/w17.jpg" alt="Coloso 클래스"><span>Coloso 클래스</span></button><button class="card rv" data-c="set"><img loading="lazy" src="img/w18.jpg" alt="수중 촬영"><span>수중 촬영</span></button><button class="card rv" data-c="set"><img loading="lazy" src="img/w19.jpg" alt="수중 촬영 현장"><span>수중 촬영 현장</span></button><button class="card rv" data-c="set"><img loading="lazy" src="img/w20.jpg" alt="크로마 촬영"><span>크로마 촬영</span></button><button class="card rv" data-c="set"><img loading="lazy" src="img/w21.jpg" alt="야외 촬영"><span>야외 촬영</span></button></div></section>
+<section id="service"><h2 class="rv">SERVICE</h2><p>촬영 분야<span class="en" lang="en">What we do</span></p><ul class="serv"><li class="rv"><h3>Broadcast</h3><p>드라마·다큐·리얼리티·예능<span class="en" lang="en">Drama, documentary, reality, entertainment</span></p></li><li class="rv"><h3>Commercial</h3><p>TVCF·바이럴·MV·홍보·전시영상<span class="en" lang="en">Commercials, music videos, exhibition films</span></p></li><li class="rv"><h3>Special</h3><p>수중·항공·고속·360VR·타임랩스<span class="en" lang="en">Underwater, aerial, high-speed, 360 VR, time-lapse</span></p></li><li class="rv"><h3>Crew</h3><p>카메라·조명·동시녹음·그립·스테디캠<span class="en" lang="en">Camera, lighting, sound, grip, Steadicam</span></p></li></ul></section>
+<section id="client"><h2 class="rv">CLIENT</h2><p>함께한 방송사·플랫폼·기업·기관<span class="en" lang="en">Who we have worked with</span></p><div class="marq"><div><img src="img/clients.jpg" alt="거래처 로고"><img src="img/clients.jpg" alt=""></div></div>
+<details><summary>주요 실적 전체 보기 (Track record, Korean)</summary><ul class="rec"><li>대우증권 홍보영상</li><li>머드펙 광고</li><li>자화전자 홍보영화</li><li>Sky Life (Wave TV)</li><li>영상다큐 “아름다운 여행”(50분) 24편 제작</li><li>CJ미디어 O&Live 채널 “Element of style” 패션매거진(30분) 13편 제작</li><li>제시카 발란스요가& 제작</li><li>이사비 Diet yoga& 제작</li><li>방송위원회 지원 다큐멘터리 2편 제작</li><li>삼성물산 상·하반기 신입사원 기록영상물 제작</li><li>여수해양 EXPO “앙골라관” 기록영상물 제작</li><li>영산 조용기자선재단 몽골·베트남 캠페인 영상물 제작</li><li>대한민국 녹색체험전 기록영상물 제작 (산업통상자원부 주관)</li><li>에너지경제신문 홍보영상물 제작</li><li>금당광산 홍보영상 제작</li><li>세계안전박람회 기상청부분 기록영상물 제작</li><li>서울중부발전본부 홍보영상 / 전시관영상 제작</li><li>한국문화재청·재단 창덕궁영상 총괄 제작</li><li>국립해양박물관 태안 전시용 영상</li><li>KDI SCHOOL 졸업식 및 행사영상</li><li>MBC every1 대한외국인</li><li>MBC every1 시골경찰 리턴즈</li><li>MBN 강석우의 종점여행</li><li>VIGLOO 세로형 웹드라마 ‘어쩌다 하우스 메이트’ 촬영</li><li>NETFLIX ‘흑백요리사’ 촬영팀 지원</li><li>동아대학교 홍보영화</li><li>학술진흥회 홍보영화</li><li>EBS 특집 다큐페스티발 “캄보디아...폴폿 25년 그 후”</li><li>MBC 방송의날 특집 “디지털시대가 온다” HD 촬영</li><li>KBS 추석특집 ENG 멀티 녹화</li><li>SKY LIFE (WAVETV) “HD 코리아” 충북·경남·강원 촬영 (3편)</li><li>MBC 특집다큐 “세계의 금융-크레딧뱅크” 프랑스·이탈리아</li><li>케이블TV O&LIVE, M-NET미디어 ENG 카메라 연간계약 운용</li><li>지상파DMB U1 MEDIA 스튜디오 카메라 연간계약 운용</li><li>CJ오쇼핑 외주 협력업체 ENG 카메라 촬영 단일계약 운용</li><li>CJ tvN 외주 협력업체 ENG 카메라 촬영 연간계약 운용</li><li>MBC플러스미디어 스튜디오 카메라 외주 협력업체 연간계약운용</li><li>한강 플로팅아일랜드 “한강 둥둥섬” 기록영상물</li><li>tvN SNL KOREA TITLE</li><li>여수해양 EXPO 몽골관 3개월 기록촬영</li><li>미국 올랜도 삼성전자 IT EXPO 촬영</li><li>삼성 사내방송 SBC ENG촬영 협력업체 등록</li><li>UHD 개국특집 “트레버 버킷리스트” 브라질 4편</li><li>UHD “THE TRAIN”</li><li>UHD “버블로 보는 세상”</li><li>UHD ASIA tvN “해외 다큐” 아시아 50분 5편</li><li>UHD SKY LIFE “혼자하는 여행” 이탈리아·프랑스</li><li>UHD 설특집 한국의 색 “COLOR SIGN” 60분 3편</li><li>UHD 몽골랠리 60분 3편</li><li>네이버·아프리카TV 중계권 및 뷰티프로그램 제작/촬영</li><li>TV조선 다큐·교양 프로그램 촬영팀</li><li>홈쇼핑 VCR 제작물 / 국제영화제 중계권 등</li></ul></details></section>
+</main>
+<footer id="contact"><p class="rv">다음 작품의 현장, 씨하우스와 함께하세요.<span class="en" lang="en">Let’s make your next scene together.</span></p><a class="big rv" href="tel:+8227853822">02-785-3822</a>
+<p>이메일 (Email) <a href="mailto:c-house616@naver.com">c-house616@naver.com</a><br>카카오톡 (KakaoTalk) 씨하우스프로덕션<br>서울 영등포구 국회대로70길 7, 동아빌딩<span class="en" lang="en">Dong-A Building, 7, Gukhoe-daero 70-gil, Yeongdeungpo-gu, Seoul, Republic of Korea</span></p></footer>
+<dialog><img alt=""><p></p></dialog>
+<script>
+document.documentElement.classList.add('js');
+const q=s=>[...document.querySelectorAll(s)],hd=document.querySelector('header'),dl=document.querySelector('dialog');
+addEventListener('scroll',()=>hd.classList.toggle('on',scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+e.target.querySelectorAll('[data-n]').forEach(n=>{let t0;const f=t=>{t0??=t;const p=Math.min((t-t0)/1200,1);n.textContent=Math.round(n.dataset.n*p);p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)})}));
+q('.rv').forEach(e=>io.observe(e));
+q('.tabs button').forEach(b=>b.onclick=()=>{q('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));q('.card').forEach(c=>{c.hidden=b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f;c.classList.add('in')})});
+q('.card').forEach(c=>c.onclick=()=>{dl.querySelector('img').src=c.querySelector('img').src;dl.querySelector('p').textContent=c.textContent+' · 닫으려면 누르세요';dl.showModal()});
+dl.onclick=()=>dl.close();
+const tc=document.querySelector('.tc'),s0=Date.now(),z=n=>String(n).padStart(2,'0');
+setInterval(()=>{const t=Date.now()-s0;tc.textContent=`REC 00:${z(t/60000%60|0)}:${z(t/1000%60|0)}:${z(t%1000/1000*30|0)}`},100);
+</script></body></html>
